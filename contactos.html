@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactos - Cake&Lover</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+</head>
+<body>
+
+    <header>
+        <div class="logo">Cake<span>&</span>Lover</div>
+        <nav>
+            <ul>
+                <li><a href="index.html"><i class="fa-solid fa-house"></i> INICIO</a></li>
+                <li><a href="blog.html"><i class="fa-solid fa-pencil"></i> BLOG</a></li>
+                <li><a href="galeria.html"><i class="fa-solid fa-image"></i> GALERÍA</a></li>
+                <li><a href="videos.html"><i class="fa-solid fa-video"></i> VIDEOS</a></li>
+                <li><a href="nosotros.html"><i class="fa-solid fa-users"></i> NOSOTROS</a></li>
+                <li><a href="contactos.html" class="active"><i class="fa-solid fa-envelope"></i> CONTACTOS</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="gradient-bar">
+            <h2>Información de Contacto</h2>
+        </div>
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+                <h3>Información</h3>
+                <table class="info-table">
+                    <tr>
+                        <td>Dirección:</td>
+                        <td>Jr. Carabaya 552 - Lima, Perú</td>
+                    </tr>
+                    <tr>
+                        <td>Teléfonos:</td>
+                        <td>987 654 321<br>901 234 567</td>
+                    </tr>
+                    <tr>
+                        <td>Email:</td>
+                        <td>info@cakelover.com</td>
+                    </tr>
+                </table>
+
+                <h3>Horario de Atención</h3>
+                <table class="info-table">
+                    <tr>
+                        <td>Lunes a Viernes:</td>
+                        <td>8:00 am - 8:00 pm</td>
+                    </tr>
+                    <tr>
+                        <td>Sábados y Feriados:</td>
+                        <td>9:00 am - 7:00 pm</td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="contact-form">
+                <h3>Déjanos tu comentario</h3>
+                <form action="#" method="POST">
+                    <label for="nombre">Nombre y Apellido</label>
+                    <input type="text" id="nombre" name="nombre" required>
+
+                    <label for="celular">Celular*</label>
+                    <input type="tel" id="celular" name="celular" required>
+
+                    <label for="email">Correo Electrónico*</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="5"></textarea>
+
+                    <button type="submit">Enviar</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="map-container">
+            <h3>Encuéntranos Aquí</h3>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d1379.868477616579!2d-76.835281195672!3d-11.984365372622475!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses!2spe!4v1762638203510!5m2!1ses!2spe" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </main>
+
+    <footer>
+        <div class="social-icons">
+            <a href="https://www.facebook.com/profile.php?id=100063638435442"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/cake_lovers16/?hl=es-la"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@cakeslovers16?is_from_webapp=1&sender_device=pc"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+        <p>&copy; 2025 Cake&Lover. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
